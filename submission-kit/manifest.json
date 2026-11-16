@@ -1,6 +1,6 @@
 {
  "note": "Пишется только tools/submission-kit.py. Картинки для форм сторонних площадок: подписи берутся из src/locales/en.json, число бесплатных разборов — из tools/prices.json, названия языков — из LABELS tools/build.py. Свип сверяет байты с этим файлом и манифест с источниками (см. «submission-kit» в landing-sweep.py).",
- "generated": "2026-11-09T18:40:10+02:00",
+ "generated": "2026-11-16T18:20:15+02:00",
  "canvas": [
   1920,
   1080
@@ -53,7 +53,7 @@
  "sources": {
   "src/locales/en.json": "98f128b912fb985d4d3cf3f757914edf7b3184f5d23aafe4d901d2dabac107ad",
   "tools/prices.json": "b544b36e6b0357b6d1098b93c495f764b10a0a62b0fca7afeec3a8dce8378af4",
-  "tools/build.py": "6ebc7d1bd1f7adc18e1dde5e3f8a17e3bd142c38599daa73740773d4fc51dc0e",
+  "tools/build.py": "43ec92c994f3d70d809c9c4fcc5f31537df768d67fc99678fc5fa7696d1ad591",
   "card1": "b937fe30548bfb27aa346a68a318446170f2611dde516bcb92bb500d6a64fee7",
   "card2": "9e6c455439d45bcd82e98376a6cba3eb00a0d34b1ed1af61d8083f02c6f1bd97",
   "card3": "d818bbbfae3d49523aa8988acdaa3a6a0015476c2c1c80fe7b429d0fea5cb9d0",
