@@ -6,7 +6,7 @@ UchiSamBot purkaa kotitehtäväsi askel askeleelta, selittää aiheen yksinkerta
 
 [Avaa Telegramissa](https://t.me/UchiSamBot?start=src_llms)
 
-[Esittelyvideo (13 s, englanniksi)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-fi.mp4)
+[Esittelyvideo (13 s, englanniksi)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-fi.mp4)
 
 ## Näin se toimii
 
@@ -42,11 +42,11 @@ Ja mikä tahansa muu koulukysymys, johon jäät jumiin.
 
 Tältä selitys näyttää — botti toimii 10 kielellä.
 
-![UchiSamBotin aloitusnäkymä](https://kerio-byte.github.io/uchisambot/img/shot1-fi.webp)
+![UchiSamBotin aloitusnäkymä](https://uchisambot.nalvorn.top/img/shot1-fi.webp)
 
-![Kotitehtävän lähettäminen UchiSamBotille](https://kerio-byte.github.io/uchisambot/img/shot2-fi.webp)
+![Kotitehtävän lähettäminen UchiSamBotille](https://uchisambot.nalvorn.top/img/shot2-fi.webp)
 
-![UchiSamBotin askel askeleelta etenevä selitys](https://kerio-byte.github.io/uchisambot/img/shot3-fi.webp)
+![UchiSamBotin askel askeleelta etenevä selitys](https://uchisambot.nalvorn.top/img/shot3-fi.webp)
 
 ## Hinnat
 
@@ -125,6 +125,6 @@ Kirjoita meille — viestisi menee tiimillemme, ja vastaamme sinulle sähköpost
 
 Käytämme sähköpostiasi vain tähän viestiin vastaamiseen.
 
-- [Lähetä viesti](https://kerio-byte.github.io/uchisambot/fi/#contact)
-- [Tietosuojakäytäntö (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Käyttöehdot (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Lähetä viesti](https://uchisambot.nalvorn.top/fi/#contact)
+- [Tietosuojakäytäntö (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Käyttöehdot (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

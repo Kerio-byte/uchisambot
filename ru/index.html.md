@@ -6,7 +6,7 @@ UchiSamBot разбирает задачу по шагам, объясняет �
 
 [Открыть в Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Демо-видео (13 с, по-русски)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-ru.mp4)
+[Демо-видео (13 с, по-русски)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-ru.mp4)
 
 ## Как это работает
 
@@ -42,11 +42,11 @@ UchiSamBot разбирает задачу по шагам, объясняет �
 
 Так выглядит разбор — бот работает на 10 языках.
 
-![Приветственное окно UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot1-ru.webp)
+![Приветственное окно UchiSamBot](https://uchisambot.nalvorn.top/img/shot1-ru.webp)
 
-![Отправка задания боту UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2-ru.webp)
+![Отправка задания боту UchiSamBot](https://uchisambot.nalvorn.top/img/shot2-ru.webp)
 
-![Пошаговый разбор от UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3-ru.webp)
+![Пошаговый разбор от UchiSamBot](https://uchisambot.nalvorn.top/img/shot3-ru.webp)
 
 ## Тарифы
 
@@ -125,6 +125,6 @@ UchiSamBot разбирает задачу по шагам, объясняет �
 
 Используем твой e-mail, только чтобы ответить на обращение.
 
-- [Отправить](https://kerio-byte.github.io/uchisambot/ru/#contact)
-- [Политика конфиденциальности](https://kerio-byte.github.io/uchisambot/privacy.html#ru)
-- [Условия использования](https://kerio-byte.github.io/uchisambot/terms.html#ru)
+- [Отправить](https://uchisambot.nalvorn.top/ru/#contact)
+- [Политика конфиденциальности](https://uchisambot.nalvorn.top/privacy.html#ru)
+- [Условия использования](https://uchisambot.nalvorn.top/terms.html#ru)

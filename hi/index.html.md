@@ -6,7 +6,7 @@ UchiSamBot आपके होमवर्क को एक-एक स्टे�
 
 [Telegram में खोलें](https://t.me/UchiSamBot?start=src_llms)
 
-[डेमो वीडियो (13 सेकंड, हिन्दी में)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-hi.mp4)
+[डेमो वीडियो (13 सेकंड, हिन्दी में)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-hi.mp4)
 
 ## यह कैसे काम करता है
 
@@ -42,11 +42,11 @@ UchiSamBot आपके होमवर्क को एक-एक स्टे�
 
 हल ऐसा दिखता है — बॉट 10 भाषाओं में काम करता है।
 
-![UchiSamBot की स्वागत स्क्रीन](https://kerio-byte.github.io/uchisambot/img/shot1-hi.webp)
+![UchiSamBot की स्वागत स्क्रीन](https://uchisambot.nalvorn.top/img/shot1-hi.webp)
 
-![UchiSamBot को सवाल भेजना](https://kerio-byte.github.io/uchisambot/img/shot2-hi.webp)
+![UchiSamBot को सवाल भेजना](https://uchisambot.nalvorn.top/img/shot2-hi.webp)
 
-![UchiSamBot से स्टेप-बाय-स्टेप हल](https://kerio-byte.github.io/uchisambot/img/shot3-hi.webp)
+![UchiSamBot से स्टेप-बाय-स्टेप हल](https://uchisambot.nalvorn.top/img/shot3-hi.webp)
 
 ## कीमतें
 
@@ -125,6 +125,6 @@ Telegram Stars से, सीधे चैट में। पहले 30 ह�
 
 हम आपका ईमेल सिर्फ़ इस संदेश का जवाब देने के लिए इस्तेमाल करते हैं।
 
-- [संदेश भेजें](https://kerio-byte.github.io/uchisambot/hi/#contact)
-- [गोपनीयता नीति (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [सेवा की शर्तें (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [संदेश भेजें](https://uchisambot.nalvorn.top/hi/#contact)
+- [गोपनीयता नीति (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [सेवा की शर्तें (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

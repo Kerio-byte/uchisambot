@@ -6,7 +6,7 @@ UchiSamBot phân tích bài tập về nhà của bạn từng bước một, gi
 
 [Mở trong Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Video demo (13 giây, tiếng Việt)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-vi.mp4)
+[Video demo (13 giây, tiếng Việt)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-vi.mp4)
 
 ## Cách hoạt động
 
@@ -42,11 +42,11 @@ Và bất kỳ câu hỏi nào ở trường khiến bạn bí.
 
 Phần phân tích trông như thế này — bot hoạt động bằng 10 ngôn ngữ.
 
-![Màn hình chào mừng của UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot1-vi.webp)
+![Màn hình chào mừng của UchiSamBot](https://uchisambot.nalvorn.top/img/shot1-vi.webp)
 
-![Gửi bài tập cho UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2-vi.webp)
+![Gửi bài tập cho UchiSamBot](https://uchisambot.nalvorn.top/img/shot2-vi.webp)
 
-![Phân tích từng bước từ UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3-vi.webp)
+![Phân tích từng bước từ UchiSamBot](https://uchisambot.nalvorn.top/img/shot3-vi.webp)
 
 ## Bảng giá
 
@@ -125,6 +125,6 @@ Hãy viết cho chúng tôi — tin nhắn của bạn sẽ đến với đội 
 
 Chúng tôi chỉ dùng email của bạn để trả lời tin nhắn này.
 
-- [Gửi tin nhắn](https://kerio-byte.github.io/uchisambot/vi/#contact)
-- [Chính sách bảo mật (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Điều khoản sử dụng (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Gửi tin nhắn](https://uchisambot.nalvorn.top/vi/#contact)
+- [Chính sách bảo mật (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Điều khoản sử dụng (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

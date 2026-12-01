@@ -6,7 +6,7 @@ UchiSamBot membahas PR kamu langkah demi langkah, menjelaskan topiknya dengan ka
 
 [Buka di Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Video demo (13 detik, bahasa Indonesia)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-id.mp4)
+[Video demo (13 detik, bahasa Indonesia)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-id.mp4)
 
 ## Cara kerja
 
@@ -42,11 +42,11 @@ Dan pertanyaan sekolah lain apa pun yang membuatmu buntu.
 
 Beginilah tampilan pembahasan — bot bekerja dalam 10 bahasa.
 
-![Layar sambutan UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot1-id.webp)
+![Layar sambutan UchiSamBot](https://uchisambot.nalvorn.top/img/shot1-id.webp)
 
-![Mengirim soal ke UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2-id.webp)
+![Mengirim soal ke UchiSamBot](https://uchisambot.nalvorn.top/img/shot2-id.webp)
 
-![Pembahasan langkah demi langkah dari UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3-id.webp)
+![Pembahasan langkah demi langkah dari UchiSamBot](https://uchisambot.nalvorn.top/img/shot3-id.webp)
 
 ## Harga
 
@@ -125,6 +125,6 @@ Tulis kepada kami — pesanmu sampai ke tim kami, dan kami balas ke emailmu. Tan
 
 Kami memakai emailmu hanya untuk membalas pesan ini.
 
-- [Kirim pesan](https://kerio-byte.github.io/uchisambot/id/#contact)
-- [Kebijakan Privasi (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Ketentuan Layanan (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Kirim pesan](https://uchisambot.nalvorn.top/id/#contact)
+- [Kebijakan Privasi (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Ketentuan Layanan (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

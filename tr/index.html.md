@@ -6,7 +6,7 @@ UchiSamBot ödevini adım adım çözmene yardımcı olur, konuyu basit kelimele
 
 [Telegram'da aç](https://t.me/UchiSamBot?start=src_llms)
 
-[Tanıtım videosu (13 sn, Türkçe)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-tr.mp4)
+[Tanıtım videosu (13 sn, Türkçe)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-tr.mp4)
 
 ## Nasıl çalışır
 
@@ -42,11 +42,11 @@ Ve takıldığın diğer tüm okul soruları.
 
 Çözüm böyle görünüyor — bot 10 dilde çalışıyor.
 
-![UchiSamBot karşılama ekranı](https://kerio-byte.github.io/uchisambot/img/shot1-tr.webp)
+![UchiSamBot karşılama ekranı](https://uchisambot.nalvorn.top/img/shot1-tr.webp)
 
-![UchiSamBot'a ödev gönderme](https://kerio-byte.github.io/uchisambot/img/shot2-tr.webp)
+![UchiSamBot'a ödev gönderme](https://uchisambot.nalvorn.top/img/shot2-tr.webp)
 
-![UchiSamBot'tan adım adım çözüm](https://kerio-byte.github.io/uchisambot/img/shot3-tr.webp)
+![UchiSamBot'tan adım adım çözüm](https://uchisambot.nalvorn.top/img/shot3-tr.webp)
 
 ## Fiyatlar
 
@@ -125,6 +125,6 @@ Bize yaz — mesajın ekibimize ulaşır, sana e-postayla yanıt veririz. Spam y
 
 E-postanı yalnızca bu mesaja yanıt vermek için kullanırız.
 
-- [Mesaj gönder](https://kerio-byte.github.io/uchisambot/tr/#contact)
-- [Gizlilik Politikası (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Kullanım Koşulları (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Mesaj gönder](https://uchisambot.nalvorn.top/tr/#contact)
+- [Gizlilik Politikası (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Kullanım Koşulları (EN/RU)](https://uchisambot.nalvorn.top/terms.html)
