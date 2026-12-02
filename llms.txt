@@ -1,0 +1,38 @@
+# UchiSamBot
+
+> Homework help bot in Telegram: step-by-step breakdowns, photo tasks, solution checks and flashcards. First 30 breakdowns free, no app to install.
+
+Open the bot: https://t.me/UchiSamBot?start=src_llms
+
+## Pages
+
+- [English: UchiSamBot — Step-by-Step Homework Help in Telegram](https://uchisambot.nalvorn.top/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Русский: UchiSamBot — разбор домашних заданий по шагам в Telegram](https://uchisambot.nalvorn.top/ru/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Español: UchiSamBot — Tareas paso a paso en Telegram](https://uchisambot.nalvorn.top/es/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Português: UchiSamBot — Tarefas passo a passo no Telegram](https://uchisambot.nalvorn.top/pt/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [हिन्दी: UchiSamBot — होमवर्क का स्टेप-बाय-स्टेप हल, Telegram में](https://uchisambot.nalvorn.top/hi/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Bahasa Indonesia: UchiSamBot — PR langkah demi langkah di Telegram](https://uchisambot.nalvorn.top/id/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Türkçe: UchiSamBot — adım adım ödev çözümü, Telegram'da](https://uchisambot.nalvorn.top/tr/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Tiếng Việt: UchiSamBot — Bài tập về nhà từng bước trên Telegram](https://uchisambot.nalvorn.top/vi/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Українська: UchiSamBot — домашні завдання покроково в Telegram](https://uchisambot.nalvorn.top/uk/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Suomi: UchiSamBot — kotitehtävät askel askeleelta Telegramissa](https://uchisambot.nalvorn.top/fi/index.html.md): landing page — features, how it works, pricing, FAQ.
+- [Privacy Policy](https://uchisambot.nalvorn.top/privacy.html.md): what data the bot handles, and how to have it deleted.
+- [Terms of Service](https://uchisambot.nalvorn.top/terms.html.md): pricing and usage rules.
+
+## Optional
+
+- [Demo video (35 s, English)](https://uchisambot.nalvorn.top/demo/uchiambot-demo.mp4)
+- [Demo video (35 s, Russian)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-ru.mp4)
+
+Hero loops (13 s, step captions in the page language):
+
+- [English](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web.mp4)
+- [Русский](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-ru.mp4)
+- [Español](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-es.mp4)
+- [Português](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-pt.mp4)
+- [हिन्दी](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-hi.mp4)
+- [Bahasa Indonesia](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-id.mp4)
+- [Türkçe](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-tr.mp4)
+- [Tiếng Việt](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-vi.mp4)
+- [Українська](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-uk.mp4)
+- [Suomi](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-fi.mp4)
