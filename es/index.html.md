@@ -6,7 +6,7 @@ UchiSamBot desglosa tus tareas paso a paso, explica el tema con palabras sencill
 
 [Abrir en Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Vídeo de demostración (13 s, en español)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-es.mp4)
+[Vídeo de demostración (13 s, en español)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-es.mp4)
 
 ## Cómo funciona
 
@@ -42,11 +42,11 @@ Y cualquier otra pregunta escolar con la que te quedes atascado.
 
 Así se ve un desglose — el bot funciona en 10 idiomas.
 
-![Pantalla de bienvenida de UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot1-es.webp)
+![Pantalla de bienvenida de UchiSamBot](https://uchisambot.nalvorn.top/img/shot1-es.webp)
 
-![Envío de una tarea a UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2-es.webp)
+![Envío de una tarea a UchiSamBot](https://uchisambot.nalvorn.top/img/shot2-es.webp)
 
-![Desglose paso a paso de UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3-es.webp)
+![Desglose paso a paso de UchiSamBot](https://uchisambot.nalvorn.top/img/shot3-es.webp)
 
 ## Precios
 
@@ -125,6 +125,6 @@ Escríbenos — tu mensaje llega a nuestro equipo y te respondemos a tu correo. 
 
 Usamos tu correo solo para responder a este mensaje.
 
-- [Enviar mensaje](https://kerio-byte.github.io/uchisambot/es/#contact)
-- [Política de privacidad (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Términos de servicio (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Enviar mensaje](https://uchisambot.nalvorn.top/es/#contact)
+- [Política de privacidad (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Términos de servicio (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

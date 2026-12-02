@@ -1,12 +1,12 @@
 # Privacy Policy
 
-UchiSamBot (Study Helper) · Last updated: 9 November 2026
+UchiSamBot (Study Helper) · Last updated: 2 December 2026
 
 **Language:** this document is published in English (this section) and Russian (the section below). There are no other language versions; on the other language pages the link here is marked “(EN/RU)”.
 
 **Язык:** документ опубликован на английском (этот раздел) и русском (раздел ниже). Других языковых версий нет; на страницах остальных языков ссылка сюда помечена «(EN/RU)».
 
-UchiSamBot (Study Helper) is a Telegram bot that helps school students understand their homework: it breaks tasks down step by step, explains topics in simple language, checks solutions, and makes revision notes. This policy explains what data the bot handles and how. It covers the bot (t.me/UchiSamBot) and its website (kerio-byte.github.io/uchisambot). In this policy, "we" means the team operating UchiSamBot.
+UchiSamBot (Study Helper) is a Telegram bot that helps school students understand their homework: it breaks tasks down step by step, explains topics in simple language, checks solutions, and makes revision notes. This policy explains what data the bot handles and how. It covers the bot (t.me/UchiSamBot) and its website (uchisambot.nalvorn.top). In this policy, "we" means the team operating UchiSamBot.
 
 ## 1. What we collect
 
@@ -77,9 +77,9 @@ Use the contact form on our website — we reply by email.
 
 ## Политика конфиденциальности
 
-UchiSamBot (Учебный помощник) · Обновлено: 9 ноября 2026
+UchiSamBot (Учебный помощник) · Обновлено: 2 декабря 2026
 
-UchiSamBot (Учебный помощник) — телеграм-бот, который помогает школьникам разбираться с домашними заданиями: разбирает задачи по шагам, объясняет темы простыми словами, проверяет решения и делает конспекты для повторения. Здесь описано, какие данные обрабатывает бот и как. Политика относится к боту (t.me/UchiSamBot) и его сайту (kerio-byte.github.io/uchisambot). В этой политике «мы» — команда, которая ведёт UchiSamBot.
+UchiSamBot (Учебный помощник) — телеграм-бот, который помогает школьникам разбираться с домашними заданиями: разбирает задачи по шагам, объясняет темы простыми словами, проверяет решения и делает конспекты для повторения. Здесь описано, какие данные обрабатывает бот и как. Политика относится к боту (t.me/UchiSamBot) и его сайту (uchisambot.nalvorn.top). В этой политике «мы» — команда, которая ведёт UchiSamBot.
 
 ### 1. Какие данные мы собираем
 

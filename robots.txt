@@ -44,4 +44,4 @@ Disallow: /demo/*.py
 Disallow: /demo/*.sh
 Disallow: /demo/*.json
 
-Sitemap: https://kerio-byte.github.io/uchisambot/sitemap.xml
+Sitemap: https://uchisambot.nalvorn.top/sitemap.xml

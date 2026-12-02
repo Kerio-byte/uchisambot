@@ -6,7 +6,7 @@ UchiSamBot розбирає домашнє завдання крок за кро
 
 [Відкрити в Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Демо-відео (13 с, українською)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web-uk.mp4)
+[Демо-відео (13 с, українською)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web-uk.mp4)
 
 ## Як це працює
 
@@ -42,11 +42,11 @@ UchiSamBot розбирає домашнє завдання крок за кро
 
 Так виглядає розбір — бот працює 10 мовами.
 
-![Вітальне вікно UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot1-uk.webp)
+![Вітальне вікно UchiSamBot](https://uchisambot.nalvorn.top/img/shot1-uk.webp)
 
-![Надсилання завдання боту UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2-uk.webp)
+![Надсилання завдання боту UchiSamBot](https://uchisambot.nalvorn.top/img/shot2-uk.webp)
 
-![Покроковий розбір від UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3-uk.webp)
+![Покроковий розбір від UchiSamBot](https://uchisambot.nalvorn.top/img/shot3-uk.webp)
 
 ## Тарифи
 
@@ -125,6 +125,6 @@ Stars — внутрішня валюта Telegram. Поповнюються п�
 
 Використовуємо твій email, лише щоб відповісти на це повідомлення.
 
-- [Надіслати повідомлення](https://kerio-byte.github.io/uchisambot/uk/#contact)
-- [Політика конфіденційності (EN/RU)](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Умови використання (EN/RU)](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Надіслати повідомлення](https://uchisambot.nalvorn.top/uk/#contact)
+- [Політика конфіденційності (EN/RU)](https://uchisambot.nalvorn.top/privacy.html)
+- [Умови використання (EN/RU)](https://uchisambot.nalvorn.top/terms.html)

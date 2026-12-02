@@ -6,7 +6,7 @@ UchiSamBot breaks down your homework step by step, explains the topic in simple 
 
 [Open in Telegram](https://t.me/UchiSamBot?start=src_llms)
 
-[Demo video (13 s, English)](https://kerio-byte.github.io/uchisambot/demo/uchiambot-demo-web.mp4)
+[Demo video (13 s, English)](https://uchisambot.nalvorn.top/demo/uchiambot-demo-web.mp4)
 
 ## How it works
 
@@ -42,11 +42,11 @@ And any other school question you are stuck on.
 
 This is what a breakdown looks like — the bot works in 10 languages.
 
-![UchiSamBot welcome screen](https://kerio-byte.github.io/uchisambot/img/shot1.webp)
+![UchiSamBot welcome screen](https://uchisambot.nalvorn.top/img/shot1.webp)
 
-![Sending a homework task to UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot2.webp)
+![Sending a homework task to UchiSamBot](https://uchisambot.nalvorn.top/img/shot2.webp)
 
-![Step-by-step breakdown from UchiSamBot](https://kerio-byte.github.io/uchisambot/img/shot3.webp)
+![Step-by-step breakdown from UchiSamBot](https://uchisambot.nalvorn.top/img/shot3.webp)
 
 ## Pricing
 
@@ -125,6 +125,6 @@ Write to us — your message goes to our team, and we reply to your email. No sp
 
 We use your email only to reply to this message.
 
-- [Send message](https://kerio-byte.github.io/uchisambot/#contact)
-- [Privacy Policy](https://kerio-byte.github.io/uchisambot/privacy.html)
-- [Terms of Service](https://kerio-byte.github.io/uchisambot/terms.html)
+- [Send message](https://uchisambot.nalvorn.top/#contact)
+- [Privacy Policy](https://uchisambot.nalvorn.top/privacy.html)
+- [Terms of Service](https://uchisambot.nalvorn.top/terms.html)
