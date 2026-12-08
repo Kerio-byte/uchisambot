@@ -1,6 +1,6 @@
 # UchiSamBot — Tarefas passo a passo no Telegram
 
-> Bot de Telegram que divide a tarefa em passos, explica os conteúdos em palavras simples e faz flashcards. Primeiras 30 explicações grátis.
+> Bot de Telegram que divide a tarefa em passos, explica os conteúdos em palavras simples e faz flashcards. Primeiras 5 explicações grátis.
 
 O UchiSamBot divide sua tarefa em passos, explica o assunto em palavras simples, confere suas respostas e faz flashcards — direto no Telegram, a qualquer hora do dia.
 
@@ -52,7 +52,7 @@ E qualquer outra dúvida escolar em que você ficar preso.
 
 Pagamento via Telegram Stars, direto no chat.
 
-- **Primeiras 30 explicações — Grátis**: Experimente o bot — não precisa pagar.
+- **Primeiras 5 explicações — Grátis**: Experimente o bot — não precisa pagar.
 - **Pacote com 5 explicações — 120 Stars**: 24 Stars por explicação — economize 20%.
 - **Pacote com 15 explicações — 300 Stars**: 20 Stars por explicação — economize 33%.
 
@@ -76,7 +76,7 @@ Dez idiomas: russo, inglês, espanhol, português, hindi, indonésio, turco, vie
 
 ### Como eu pago?
 
-Com Telegram Stars, direto no chat. As primeiras 30 explicações são grátis; depois disso, você pode comprar uma explicação avulsa ou um pacote.
+Com Telegram Stars, direto no chat. As primeiras 5 explicações são grátis; depois disso, você pode comprar uma explicação avulsa ou um pacote.
 
 ### Preciso instalar alguma coisa?
 
@@ -115,7 +115,7 @@ As explicações são geradas por IA, por isso pode haver erros. O bot mostra ca
 
 ## Está preso numa tarefa agora mesmo?
 
-Envie para o bot — as primeiras 30 explicações são grátis.
+Envie para o bot — as primeiras 5 explicações são grátis.
 
 [Abrir no Telegram](https://t.me/UchiSamBot?start=src_llms)
 

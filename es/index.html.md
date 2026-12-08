@@ -1,6 +1,6 @@
 # UchiSamBot — Tareas paso a paso en Telegram
 
-> Bot de Telegram que desglosa las tareas paso a paso, explica los temas con palabras sencillas y crea tarjetas de repaso. Primeros 30 desgloses gratis.
+> Bot de Telegram que desglosa las tareas paso a paso, explica los temas con palabras sencillas y crea tarjetas de repaso. Primeros 5 desgloses gratis.
 
 UchiSamBot desglosa tus tareas paso a paso, explica el tema con palabras sencillas, revisa tus respuestas y crea tarjetas de repaso — directamente en Telegram, a cualquier hora del día.
 
@@ -52,7 +52,7 @@ Así se ve un desglose — el bot funciona en 10 idiomas.
 
 Pago con Telegram Stars, directamente en el chat.
 
-- **Los primeros 30 desgloses — Gratis**: Prueba el bot — no hace falta pagar.
+- **Los primeros 5 desgloses — Gratis**: Prueba el bot — no hace falta pagar.
 - **Paquete de 5 desgloses — 120 Stars**: 24 Stars por desglose — ahorras un 20%.
 - **Paquete de 15 desgloses — 300 Stars**: 20 Stars por desglose — ahorras un 33%.
 
@@ -76,7 +76,7 @@ Diez idiomas: ruso, inglés, español, portugués, hindi, indonesio, turco, viet
 
 ### ¿Cómo pago?
 
-Con Telegram Stars, directamente en el chat. Los primeros 30 desgloses son gratis; después puedes comprar un desglose suelto o un paquete.
+Con Telegram Stars, directamente en el chat. Los primeros 5 desgloses son gratis; después puedes comprar un desglose suelto o un paquete.
 
 ### ¿Tengo que instalar algo?
 
@@ -115,7 +115,7 @@ Las explicaciones las genera una IA, así que puede haber errores. El bot muestr
 
 ## ¿Atascado con un ejercicio ahora mismo?
 
-Mándalo al bot — los primeros 30 desgloses son gratis.
+Mándalo al bot — los primeros 5 desgloses son gratis.
 
 [Abrir en Telegram](https://t.me/UchiSamBot?start=src_llms)
 

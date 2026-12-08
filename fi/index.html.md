@@ -1,6 +1,6 @@
 # UchiSamBot — kotitehtävät askel askeleelta Telegramissa
 
-> Kotitehtäväbotti Telegramissa: selitys askel askeleelta, tehtävät kuvana, ratkaisun tarkistus ja kertauskortit. 30 selitystä ilmaiseksi.
+> Kotitehtäväbotti Telegramissa: selitys askel askeleelta, tehtävät kuvana, ratkaisun tarkistus ja kertauskortit. 5 selitystä ilmaiseksi.
 
 UchiSamBot purkaa kotitehtäväsi askel askeleelta, selittää aiheen yksinkertaisin sanoin, tarkistaa vastauksesi ja tekee kertauskortit — suoraan Telegramissa, mihin aikaan tahansa.
 
@@ -52,7 +52,7 @@ Tältä selitys näyttää — botti toimii 10 kielellä.
 
 Maksu Telegram-tähdillä suoraan keskustelussa.
 
-- **Ensimmäiset 30 selitystä — Ilmaiseksi**: Kokeile bottia — maksua ei tarvita.
+- **Ensimmäiset 5 selitystä — Ilmaiseksi**: Kokeile bottia — maksua ei tarvita.
 - **5 selityksen paketti — 120 tähteä**: 24 tähteä selitykseltä — säästä 20 %.
 - **15 selityksen paketti — 300 tähteä**: 20 tähteä selitykseltä — säästä 33 %.
 
@@ -76,7 +76,7 @@ Kymmenellä kielellä: venäjä, englanti, espanja, portugali, hindi, indonesia,
 
 ### Miten maksan?
 
-Telegram-tähdillä suoraan keskustelussa. Ensimmäiset 30 selitystä ovat ilmaisia; sen jälkeen voit ostaa yhden selityksen tai paketin.
+Telegram-tähdillä suoraan keskustelussa. Ensimmäiset 5 selitystä ovat ilmaisia; sen jälkeen voit ostaa yhden selityksen tai paketin.
 
 ### Tarvitseeko jotain asentaa?
 
@@ -115,7 +115,7 @@ Selitykset tuottaa tekoäly, joten virhe on mahdollinen. Jokainen vaihe näytet�
 
 ## Jäitkö juuri nyt jumiin tehtävän kanssa?
 
-Lähetä se botille — ensimmäiset 30 selitystä ovat ilmaisia.
+Lähetä se botille — ensimmäiset 5 selitystä ovat ilmaisia.
 
 [Avaa Telegramissa](https://t.me/UchiSamBot?start=src_llms)
 

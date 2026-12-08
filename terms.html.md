@@ -1,6 +1,6 @@
 # Terms of Service
 
-UchiSamBot (Study Helper) · Last updated: 9 November 2026
+UchiSamBot (Study Helper) · Last updated: 8 December 2026
 
 **Language:** this document is published in English (this section) and Russian (the section below). There are no other language versions; on the other language pages the link here is marked “(EN/RU)”.
 
@@ -24,7 +24,7 @@ The service is intended for school students and their parents. If you are a mino
 
 ## 4. Free and paid
 
-The first 30 breakdowns are free for every user. After that, breakdown packs can be purchased with Telegram Stars: 1 breakdown — 30 Stars; a pack of 5 — 120 Stars; a pack of 15 — 300 Stars. There are no subscriptions and no auto-renewals. Payments are processed by Telegram — we never see your card or bank details.
+The first 5 breakdowns are free for every user. After that, breakdown packs can be purchased with Telegram Stars: 1 breakdown — 30 Stars; a pack of 5 — 120 Stars; a pack of 15 — 300 Stars. There are no subscriptions and no auto-renewals. Payments are processed by Telegram — we never see your card or bank details.
 
 ## 5. Cancelling a purchase and refunds
 
@@ -74,7 +74,7 @@ Use the contact form on our website — we reply by email.
 
 ## Условия использования
 
-UchiSamBot (Учебный помощник) · Обновлено: 9 ноября 2026
+UchiSamBot (Учебный помощник) · Обновлено: 8 декабря 2026
 
 Эти условия описывают правила использования UchiSamBot (Учебный помощник) — телеграм-бота для школьников. Пользуясь ботом, вы соглашаетесь с этими условиями.
 
@@ -94,7 +94,7 @@ UchiSamBot помогает разбираться с домашними зад�
 
 ### 4. Бесплатно и платно
 
-Первые 30 разборов — бесплатно для каждого пользователя. Дальше пакеты разборов покупаются за звёзды Telegram: 1 разбор — 30 звёзд; пакет из 5 — 120 звёзд; пакет из 15 — 300 звёзд. Подписок и автосписаний нет. Платежи обрабатывает Telegram — данные ваших карт и счетов к нам не попадают.
+Первые 5 разборов — бесплатно для каждого пользователя. Дальше пакеты разборов покупаются за звёзды Telegram: 1 разбор — 30 звёзд; пакет из 5 — 120 звёзд; пакет из 15 — 300 звёзд. Подписок и автосписаний нет. Платежи обрабатывает Telegram — данные ваших карт и счетов к нам не попадают.
 
 ### 5. Отказ от покупки и возврат звёзд
 

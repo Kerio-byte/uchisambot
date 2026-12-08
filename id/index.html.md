@@ -1,6 +1,6 @@
 # UchiSamBot — PR langkah demi langkah di Telegram
 
-> Bot Telegram yang membahas PR langkah demi langkah, menjelaskan topik dengan kata sederhana, memeriksa jawaban, dan membuat kartu belajar. 30 pembahasan gratis.
+> Bot Telegram yang membahas PR langkah demi langkah, menjelaskan topik dengan kata sederhana, memeriksa jawaban, dan membuat kartu belajar. 5 pembahasan gratis.
 
 UchiSamBot membahas PR kamu langkah demi langkah, menjelaskan topiknya dengan kata-kata sederhana, memeriksa jawabanmu, dan membuat kartu belajar — langsung di Telegram, kapan saja.
 
@@ -52,7 +52,7 @@ Beginilah tampilan pembahasan — bot bekerja dalam 10 bahasa.
 
 Pembayaran lewat Telegram Stars, langsung di chat.
 
-- **30 pembahasan pertama — Gratis**: Coba botnya — tanpa perlu bayar.
+- **5 pembahasan pertama — Gratis**: Coba botnya — tanpa perlu bayar.
 - **Paket 5 pembahasan — 120 Stars**: 24 Stars per pembahasan — hemat 20%.
 - **Paket 15 pembahasan — 300 Stars**: 20 Stars per pembahasan — hemat 33%.
 
@@ -76,7 +76,7 @@ Sepuluh bahasa: Rusia, Inggris, Spanyol, Portugis, Hindi, Indonesia, Turki, Viet
 
 ### Bagaimana cara membayar?
 
-Dengan Telegram Stars, langsung di chat. 30 pembahasan pertama gratis; setelah itu kamu bisa membeli satu pembahasan atau paket.
+Dengan Telegram Stars, langsung di chat. 5 pembahasan pertama gratis; setelah itu kamu bisa membeli satu pembahasan atau paket.
 
 ### Apakah perlu instal sesuatu?
 
@@ -115,7 +115,7 @@ Pembahasan dibuat oleh AI, jadi bisa ada kesalahan. Bot menunjukkan setiap langk
 
 ## Sedang buntu dengan soal sekarang?
 
-Kirim ke botnya — 30 pembahasan pertama gratis.
+Kirim ke botnya — 5 pembahasan pertama gratis.
 
 [Buka di Telegram](https://t.me/UchiSamBot?start=src_llms)
 

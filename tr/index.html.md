@@ -1,6 +1,6 @@
 # UchiSamBot — adım adım ödev çözümü, Telegram'da
 
-> Ödevini adım adım çözmene yardımcı olan, konuları basit kelimelerle anlatan, çözümleri kontrol eden ve kartlar hazırlayan Telegram botu. İlk 30 çözüm ücretsiz.
+> Ödevini adım adım çözmene yardımcı olan, konuları basit kelimelerle anlatan, çözümleri kontrol eden ve kartlar hazırlayan Telegram botu. İlk 5 çözüm ücretsiz.
 
 UchiSamBot ödevini adım adım çözmene yardımcı olur, konuyu basit kelimelerle anlatır, cevaplarını kontrol eder ve tekrar kartları hazırlar — tam da Telegram'ın içinde, günün her saati.
 
@@ -52,7 +52,7 @@ Ve takıldığın diğer tüm okul soruları.
 
 Ödeme, doğrudan sohbet içinde Telegram Stars ile yapılır.
 
-- **İlk 30 çözüm — Ücretsiz**: Botu dene — ödeme gerekmez.
+- **İlk 5 çözüm — Ücretsiz**: Botu dene — ödeme gerekmez.
 - **5 çözümlük paket — 120 Stars**: Çözüm başına 24 Stars — %20 tasarruf.
 - **15 çözümlük paket — 300 Stars**: Çözüm başına 20 Stars — %33 tasarruf.
 
@@ -76,7 +76,7 @@ On dil: Rusça, İngilizce, İspanyolca, Portekizce, Hintçe, Endonezce, Türkç
 
 ### Nasıl ödeme yaparım?
 
-Sohbetin içinde Telegram Stars ile. İlk 30 çözüm ücretsiz; sonrasında tek çözüm ya da paket satın alabilirsin.
+Sohbetin içinde Telegram Stars ile. İlk 5 çözüm ücretsiz; sonrasında tek çözüm ya da paket satın alabilirsin.
 
 ### Bir şey kurmam gerekiyor mu?
 
@@ -115,7 +115,7 @@ Sıradan bir sohbet botundan farklı olarak burada bir öğretme yöntemi var: h
 
 ## Şu an bir soruda takıldın mı?
 
-Bota gönder — ilk 30 çözüm ücretsiz.
+Bota gönder — ilk 5 çözüm ücretsiz.
 
 [Telegram'da aç](https://t.me/UchiSamBot?start=src_llms)
 

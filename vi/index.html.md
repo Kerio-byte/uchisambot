@@ -1,6 +1,6 @@
 # UchiSamBot — Bài tập về nhà từng bước trên Telegram
 
-> Bot Telegram phân tích bài tập về nhà từng bước, giải thích chủ đề bằng từ đơn giản, kiểm tra bài giải và tạo thẻ ghi nhớ. 30 lần phân tích đầu tiên miễn phí.
+> Bot Telegram phân tích bài tập về nhà từng bước, giải thích chủ đề bằng từ đơn giản, kiểm tra bài giải và tạo thẻ ghi nhớ. 5 lần phân tích đầu tiên miễn phí.
 
 UchiSamBot phân tích bài tập về nhà của bạn từng bước một, giải thích chủ đề bằng những từ đơn giản, kiểm tra câu trả lời và tạo thẻ ghi nhớ — ngay trong Telegram, bất cứ lúc nào trong ngày.
 
@@ -52,7 +52,7 @@ Phần phân tích trông như thế này — bot hoạt động bằng 10 ngôn
 
 Thanh toán bằng Telegram Stars, ngay trong cuộc trò chuyện.
 
-- **30 lần phân tích đầu tiên — Miễn phí**: Dùng thử bot — không cần thanh toán.
+- **5 lần phân tích đầu tiên — Miễn phí**: Dùng thử bot — không cần thanh toán.
 - **Gói 5 lần phân tích — 120 Stars**: 24 Stars mỗi lần phân tích — tiết kiệm 20%.
 - **Gói 15 lần phân tích — 300 Stars**: 20 Stars mỗi lần phân tích — tiết kiệm 33%.
 
@@ -76,7 +76,7 @@ Mười ngôn ngữ: tiếng Nga, tiếng Anh, tiếng Tây Ban Nha, tiếng B�
 
 ### Thanh toán thế nào?
 
-Bằng Telegram Stars, ngay trong cuộc trò chuyện. 30 lần phân tích đầu tiên miễn phí; sau đó bạn có thể mua một lần phân tích hoặc một gói.
+Bằng Telegram Stars, ngay trong cuộc trò chuyện. 5 lần phân tích đầu tiên miễn phí; sau đó bạn có thể mua một lần phân tích hoặc một gói.
 
 ### Có cần cài đặt gì không?
 
@@ -115,7 +115,7 @@ Phân tích do AI tạo ra nên có thể có lỗi. Bot trình bày từng bư�
 
 ## Đang bí một bài ngay lúc này?
 
-Gửi bài cho bot — 30 lần phân tích đầu tiên miễn phí.
+Gửi bài cho bot — 5 lần phân tích đầu tiên miễn phí.
 
 [Mở trong Telegram](https://t.me/UchiSamBot?start=src_llms)
 
