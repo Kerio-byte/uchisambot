@@ -1,6 +1,6 @@
 # UchiSamBot — Tareas paso a paso en Telegram
 
-> Bot de Telegram que desglosa las tareas paso a paso, explica los temas con palabras sencillas y crea tarjetas de repaso. Primeros 5 desgloses gratis.
+> Tareas escolares paso a paso: envía el texto o una foto y recibe la solución con cada paso explicado. Las primeras 5 son gratis.
 
 UchiSamBot desglosa tus tareas paso a paso, explica el tema con palabras sencillas, revisa tus respuestas y crea tarjetas de repaso — directamente en Telegram, a cualquier hora del día.
 

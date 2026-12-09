@@ -1,6 +1,6 @@
 # UchiSamBot — kotitehtävät askel askeleelta Telegramissa
 
-> Kotitehtäväbotti Telegramissa: selitys askel askeleelta, tehtävät kuvana, ratkaisun tarkistus ja kertauskortit. 5 selitystä ilmaiseksi.
+> Koulutehtävät askel askeleelta: lähetä teksti tai kuva ja saat ratkaisun jokainen vaihe selitettynä. Ensimmäiset 5 tehtävää ilmaiseksi.
 
 UchiSamBot purkaa kotitehtäväsi askel askeleelta, selittää aiheen yksinkertaisin sanoin, tarkistaa vastauksesi ja tekee kertauskortit — suoraan Telegramissa, mihin aikaan tahansa.
 

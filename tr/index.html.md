@@ -1,6 +1,6 @@
 # UchiSamBot — adım adım ödev çözümü, Telegram'da
 
-> Ödevini adım adım çözmene yardımcı olan, konuları basit kelimelerle anlatan, çözümleri kontrol eden ve kartlar hazırlayan Telegram botu. İlk 5 çözüm ücretsiz.
+> Okul ödevleri adım adım: metin veya fotoğraf gönder, her adımı açıklanmış çözümü al. İlk 5 ödev ücretsiz.
 
 UchiSamBot ödevini adım adım çözmene yardımcı olur, konuyu basit kelimelerle anlatır, cevaplarını kontrol eder ve tekrar kartları hazırlar — tam da Telegram'ın içinde, günün her saati.
 

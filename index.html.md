@@ -1,6 +1,6 @@
 # UchiSamBot — Step-by-Step Homework Help in Telegram
 
-> Homework help bot in Telegram: step-by-step breakdowns, photo tasks, solution checks and flashcards. First 5 breakdowns free, no app to install.
+> Homework in Telegram, step by step: send a task as text or a photo and get the solution with every step explained. First 5 tasks are free.
 
 UchiSamBot breaks down your homework step by step, explains the topic in simple words, checks your answers and makes flashcards — right in Telegram, any time of day.
 

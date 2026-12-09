@@ -1,6 +1,6 @@
 # UchiSamBot — Bài tập về nhà từng bước trên Telegram
 
-> Bot Telegram phân tích bài tập về nhà từng bước, giải thích chủ đề bằng từ đơn giản, kiểm tra bài giải và tạo thẻ ghi nhớ. 5 lần phân tích đầu tiên miễn phí.
+> Bài tập về nhà từng bước: gửi văn bản hoặc ảnh và nhận lời giải kèm giải thích từng bước. 5 bài đầu miễn phí.
 
 UchiSamBot phân tích bài tập về nhà của bạn từng bước một, giải thích chủ đề bằng những từ đơn giản, kiểm tra câu trả lời và tạo thẻ ghi nhớ — ngay trong Telegram, bất cứ lúc nào trong ngày.
 

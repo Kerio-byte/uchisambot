@@ -1,6 +1,6 @@
 # UchiSamBot — PR langkah demi langkah di Telegram
 
-> Bot Telegram yang membahas PR langkah demi langkah, menjelaskan topik dengan kata sederhana, memeriksa jawaban, dan membuat kartu belajar. 5 pembahasan gratis.
+> Tugas sekolah langkah demi langkah: kirim teks atau foto dan dapatkan solusi dengan penjelasan tiap langkah. 5 tugas pertama gratis.
 
 UchiSamBot membahas PR kamu langkah demi langkah, menjelaskan topiknya dengan kata-kata sederhana, memeriksa jawabanmu, dan membuat kartu belajar — langsung di Telegram, kapan saja.
 
