@@ -226,10 +226,26 @@ main{display:block}
    на низком экране колонки начинаются сверху, а не по центру. Кегль уже сжат выше. */
 @media(max-height:430px) and (orientation:landscape){
   .top-in{min-height:52px}
-  .hero{padding-top:16px}
+  .hero{padding-top:8px}
   .hero-in{align-items:start}
-  h1{font-size:clamp(26px,4.6vw,34px)}
-  .lead{font-size:17px;margin:10px 0 16px}
+  h1{font-size:clamp(22px,3.9vw,30px)}
+  .lead{font-size:16px;margin:6px 0 10px}
+  /* 15.12.2026: на низком экране кнопка героя не влезала в первый экран — замер батареи
+     landing-first-screen давал 366 при экране 320 (8 языков) и до 397 у вьетнамского.
+     Чипсы под заголовком здесь дороже кнопки: они повторяют то, что сказано ниже по
+     странице, а кнопка — единственное действие на первом экране. */
+  .chips{display:none}
+  .cta-row{margin-top:0}
+}
+/* Низкий телефон СТОЙМЯ (15.12.2026): 360x640 — кнопка героя кончалась на 651 при экране 640.
+   Провал давал только вьетнамский (самый длинный заголовок), но правило общее: на низком
+   портретном экране вертикаль сжимается так же, как в ландшафте, — только чипсы остаются
+   (в портрете они читаются, в ландшафте от них отказались выше). */
+@media(max-height:660px) and (orientation:portrait){
+  .hero{padding-top:22px}
+  h1{font-size:clamp(24px,6.4vw,30px)}
+  .lead{margin:12px 0 16px}
+  .hero-in .chips{margin-top:12px}
 }
 
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
@@ -439,6 +455,16 @@ html.js .rv.rv-in{opacity:1;transition:opacity .5s ease}
    страницей. Ответы FAQ раскрывает скрипт ниже по beforeprint — в CSS это сделать нельзя. */
 @media print{
   @page{margin:12mm 10mm}
+  /* 15.12.2026: украинская версия выросла до 8 листов при бюджете 7 (замер: 349 знаков
+     последнего листа). Кегль бумаги на пункт меньше — по всем языкам: бюджет держит
+     предел, а не наоборот, поэтому сжимаем носитель, а не поднимаем планку. */
+  body{font-size:15px}
+  /* 15.12.2026: вертикаль бумаги поджата — украинская версия держала 8 листов при
+     бюджете 7 (последний лист — 349 знаков), а уменьшение кегля на разбивку не влияло:
+     листы нарезают блоки, а не строки. Экономим поля секций и карточек. */
+  .sec{padding-top:14px}
+  .sec-head{margin-bottom:16px}
+  .card,.price,.steps li,.ref-band,.parents-band{padding:14px 16px}
   html,body{background:#fff!important;color:#111!important}
   html.js .rv{opacity:1!important;transform:none!important;transition:none!important}
   .hero-in{grid-template-columns:1fr!important}
