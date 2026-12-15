@@ -802,7 +802,7 @@ html.js .rv.rv-in{opacity:1;transition:opacity .5s ease}
   // языка при сборке страницы: data-play-label — вторая сторона.
   var btn = document.getElementById('video-toggle');
   if (!btn) return;
-  var userPaused = false, userStarted = false, onScreen = true;
+  var userPaused = false, userStarted = false, onScreen = true, selfPaused = false;
   // Отказ загрузки ролика (26.10.2026). Замер: обрыв запроса, 404 и недокачанный файл
   // дают `error` на самом <video> (MEDIA_ERR_DECODE), кадр-постер остаётся — а кнопка
   // висела на экране и после нажатия переключалась на «паузу», хотя ничего не играло.
@@ -903,7 +903,20 @@ html.js .rv.rv-in{opacity:1;transition:opacity .5s ease}
     sync();
   });
   v.addEventListener('play', function(){ sync(); watchdog(); });
-  v.addEventListener('pause', function(){ stopWatchdog(); sync(); });
+  v.addEventListener('pause', function(){
+    stopWatchdog(); sync();
+    // 15.12.2026, WebKit. Обрыв ПОСРЕДИ файла этот движок закрывает паузой: paused=true,
+    // readyState 4, currentTime стоит, а `waiting` и `error` не приходят вовсе — сторож
+    // молчит, и человек видит кнопку «играть» без признака висяка (замер: marker=None,
+    // state='pause'). Пауза без нашего userPaused, не в конце ролика и пока кадр на
+    // экране — это не человек решил, а канал замолчал. Тот же stalled, что ставит сторож.
+    if (!userPaused && !selfPaused && !v.ended && !failed) {
+      stalled = true;
+      if (v.parentNode && v.parentNode.setAttribute) v.parentNode.setAttribute('data-video', 'stalled');
+      sync();
+    }
+    selfPaused = false;
+  });
   // Отказ ролика (26.10.2026). Об одном и том же приходят ДВА разных события:
   //   * обрыв или 404 на выборе источника — `error` приходит на <source>, а у самого
   //     <video> остаётся networkState=3 (NETWORK_NO_SOURCE) и error=null;
@@ -938,7 +951,15 @@ html.js .rv.rv-in{opacity:1;transition:opacity .5s ease}
   }
   // Живой канал: первый пришедший байт снимает сторожа и состояние висяка. `waiting` —
   // единственный сигнал «браузер ждёт данных»: взвод здесь, снятие — на `progress`.
-  v.addEventListener('progress', clearStall);
+  // 15.12.2026, WebKit: `progress` приходит и БЕЗ новых байтов (замер: буфер 7.45 до и
+  // после). Такой «прогресс» — не жизнь, и сторожа он не снимает: иначе сторож снят ровно
+  // в тот момент, когда канал замолчал (waiting → progress → сторож отменён → висяк не
+  // ставится вовсе). Снимаем только если буфер реально вырос.
+  var progBytes = 0;
+  v.addEventListener('progress', function(){
+    var b = bytes();
+    if (b > progBytes + 0.001) { progBytes = b; clearStall(); watchdog(); }
+  });
   v.addEventListener('loadeddata', clearStall);
   v.addEventListener('canplay', clearStall);
   v.addEventListener('waiting', watchdog);
@@ -955,12 +976,12 @@ html.js .rv.rv-in{opacity:1;transition:opacity .5s ease}
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function(es){
       onScreen = es[es.length - 1].isIntersecting;
-      if (!onScreen) { try { v.pause(); } catch(e){} }
+      if (!onScreen) { selfPaused = true; try { v.pause(); } catch(e){} }
       else if (canPlay()) play();
     }, {threshold: 0.15}).observe(v);
   }
   document.addEventListener('visibilitychange', function(){
-    if (document.hidden) { try { v.pause(); } catch(e){} }
+    if (document.hidden) { selfPaused = true; try { v.pause(); } catch(e){} }
     else if (canPlay()) play();
   });
   // Автозапуска в разметке НЕТ: ролик стартует только здесь — после того как найден
