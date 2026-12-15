@@ -1,6 +1,6 @@
 # Privacy Policy
 
-UchiSamBot (Study Helper) · Last updated: 2 December 2026
+UchiSamBot (Study Helper) · Last updated: 14 December 2026
 
 **Language:** this document is published in English (this section) and Russian (the section below). There are no other language versions; on the other language pages the link here is marked “(EN/RU)”.
 
@@ -61,7 +61,7 @@ Our website is hosted on GitHub Pages. GitHub may keep standard technical logs (
 
 The “Featured on” strip at the bottom of our pages shows pictures of the launch platforms where our bot is listed: LiftOff (lift-off.sh), StartupBase (startupbase.io), Fazier (fazier.com), ShowMeBestAI (showmebest.ai), Aura++ (auraplusplus.com) and Startup Fame (startupfa.me). Each picture leads to our own page on that platform. All of those pictures are stored on our own site and load from this site, so opening a page sends no request to those platforms at all — they do not see your IP address and do not learn that you visited us. The pictures work only as links: clicking one takes you to the platform's site, and from that moment its own privacy policy applies. We pass nothing else to them. Two plain text links in our footer — Realistic AI (realisticai.io) and Based Tools AI (basedtools.ai) — lead to other sites; like the pictures, they send nothing until you click one.
 
-The site itself sets no cookies and runs no analytics, advertising or other third-party scripts.
+The site itself sets no cookies and no analytics from third parties, advertising or tracking scripts. It does count visits, using our own counter: a single 1×1 image served from tools.nalvorn.top. That request carries no cookie and no identifier — we store the page path, the referring host (for example peerpush.com), the country Cloudflare reports, and a short SHA-256 prefix of the IP address rather than the address itself. The counter exists so we can tell which listing actually brings readers instead of guessing. It is not present on this page or on our Terms page.
 
 The contact form keeps one technical token in your browser's session storage so that the confirmation belongs to your own submission — the token disappears when you close the tab.
 
@@ -77,7 +77,7 @@ Use the contact form on our website — we reply by email.
 
 ## Политика конфиденциальности
 
-UchiSamBot (Учебный помощник) · Обновлено: 2 декабря 2026
+UchiSamBot (Учебный помощник) · Обновлено: 14 декабря 2026
 
 UchiSamBot (Учебный помощник) — телеграм-бот, который помогает школьникам разбираться с домашними заданиями: разбирает задачи по шагам, объясняет темы простыми словами, проверяет решения и делает конспекты для повторения. Здесь описано, какие данные обрабатывает бот и как. Политика относится к боту (t.me/UchiSamBot) и его сайту (uchisambot.nalvorn.top). В этой политике «мы» — команда, которая ведёт UchiSamBot.
 
@@ -134,7 +134,7 @@ UchiSamBot (Учебный помощник) — телеграм-бот, кот
 
 Полоса «Featured on» внизу страниц показывает картинки площадок запусков, где значится наш бот: LiftOff (lift-off.sh), StartupBase (startupbase.io), Fazier (fazier.com), ShowMeBestAI (showmebest.ai), Aura++ (auraplusplus.com) и Startup Fame (startupfa.me). Каждая картинка ведёт на нашу страницу на этой площадке. Все эти картинки хранятся на нашем сайте и загружаются с нашего сервера, поэтому при открытии страницы к площадкам не уходит ни одного запроса — они не видят ваш IP-адрес и не узнают, что вы заходили к нам. Картинки работают только как ссылки: нажатие ведёт на сайт площадки, и с этого момента действует её собственная политика конфиденциальности. Больше мы им ничего не передаём. Две обычные текстовые ссылки в подвале — Realistic AI (realisticai.io) и Based Tools AI (basedtools.ai) — ведут на другие сайты; как и картинки, они ничего не отправляют, пока вы по ним не нажмёте.
 
-Сам сайт не ставит cookie и не использует аналитику, рекламу и сторонние скрипты.
+Сам сайт не ставит cookie и не использует аналитику сторонних сервисов — ни рекламу, ни отслеживающие скрипты. Посещения мы считаем своим счётчиком: одна картинка 1×1 с нашего же сервера tools.nalvorn.top. Этот запрос не несёт ни cookie, ни идентификатора — мы сохраняем путь страницы, хост, с которого пришёл читатель (например peerpush.com), страну по данным Cloudflare и короткий префикс SHA-256 от IP-адреса, а не сам адрес. Счётчик нужен, чтобы знать, какая площадка действительно приводит читателей, а не догадываться. На этой странице и на странице Условий его нет.
 
 Контактная форма хранит один технический токен в памяти вкладки, чтобы подтверждение относилось именно к вашей отправке; токен исчезает, когда вкладка закрывается.
 
