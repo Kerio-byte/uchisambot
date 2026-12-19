@@ -1,6 +1,6 @@
 {
  "note": "Пишется только tools/submission-kit.py. Картинки для форм сторонних площадок: подписи берутся из src/locales/en.json, число бесплатных разборов — из tools/prices.json, названия языков — из LABELS tools/build.py. Свип сверяет байты с этим файлом и манифест с источниками (см. «submission-kit» в landing-sweep.py).",
- "generated": "2026-12-09T19:18:31+02:00",
+ "generated": "2026-12-19T09:58:31+02:00",
  "canvas": [
   1920,
   1080
@@ -12,7 +12,7 @@
  "cards": {
   "screen1.png": {
    "card": "1",
-   "sha256": "801ae7da98180b824c31d694979fcb4924ed1ab450c6d7e8dbb3dced5ec1c4ad",
+   "sha256": "953e41d9e72dbab78b8c86bc2fa96729569f65404a0f3cf64831be5533f68931",
    "source": "card1",
    "title": "Homework that finally makes sense",
    "sub": "UchiSamBot breaks down your homework step by step, explains the topic in simple words, checks your answers and makes flashcards — right in Telegram, any time of day.",
@@ -24,7 +24,7 @@
   },
   "screen2.png": {
    "card": "2",
-   "sha256": "d73fa6057c4915cdc77242805356c2654e3ca85890a61f4511ff5fdb1fe8ace2",
+   "sha256": "c1c9bc2b387f34774db20046b602f9f4899e5b8163938d1ea7e04ef59531ef25",
    "source": "card2",
    "title": "Send a task",
    "sub": "Type your question or snap a photo of the problem.",
@@ -33,7 +33,7 @@
   },
   "screen3.png": {
    "card": "3",
-   "sha256": "368f812b237d5232a104ab31ca4aed2eeb107a436edf9ed436e067796249d0ec",
+   "sha256": "426e912cafa3e0e44a324ebb916a0ab5dbf6b91ccfeb1f8d72a74b0f00b55306",
    "source": "card3",
    "title": "Get a breakdown",
    "sub": "The bot breaks it down step by step and explains every move.",
@@ -42,7 +42,7 @@
   },
   "screen4.png": {
    "card": "4",
-   "sha256": "15e30d490b80908618f8e77b9a2ea5d7b5a7b27ca8b86f2fac9f4cbd381b58a5",
+   "sha256": "8b33d797de3892dc4c9a197c0db103a092f3e4683f6b754a53db8e1d6bae3916",
    "source": "card4",
    "title": "10 languages",
    "sub": "English · Русский · Español · Português · हिन्दी · Bahasa Indonesia · Türkçe · Tiếng Việt · Українська · Suomi",
@@ -54,10 +54,10 @@
   "src/locales/en.json": "c6f64b7ced4f88d895056e014142d2fdfce232299aa60348754ef3c768144260",
   "tools/prices.json": "a880f51423965a3bdbf5d6b9a86820173b30f5be0f6bfaac579c1808b3fbd03e",
   "tools/build.py": "170c3ec1af0014aaafbf7ae4399dfab8ce42f1d38b085eb1afe7801ad3e0b4a4",
-  "card1": "34ea7bb21691113c02cda40ff3960d2c9aee796f9767bc95e2aeefb222df334e",
-  "card2": "3e5d93d461c403edc819e6e76008658d9ea6524205ec63b437065b22e94a8b94",
-  "card3": "4cd67af379b2f440c45d3d85050127497b27b8616f76bb2a8e5dd82898c337d1",
-  "card4": "a860c616e925461e35b3abc412851ce2791a8a873b499d2c73b252cb11be2af5",
+  "card1": "fa582ac047ba4b8871cdadc766c17d1989fcc4da2fbb5bfaf669fafa009e6cef",
+  "card2": "24014246fa62ccc1e2e773404999b32a36b6de6b6007e521eb95bf52d6d3f25f",
+  "card3": "1e97cca8a5c371edf2ec53719fe6e3925817eeb239a4fea95461b7f7cfdcd3b9",
+  "card4": "9a5579755beffa07e5ced8b2d40db1e3bb2dd4506ea827556c61ab9bd64357f0",
   "fonts/langs-cyrillic.woff2": "022880ea8601ba4765b7b9e6b63b14fb68b992eef5691847ff189c3c3d096b74",
   "fonts/langs-devanagari.woff2": "4bbbb1988309fe667c006e1a19d190b573cfc7ae34f3c67052b05309c65281f6",
   "fonts/langs-vietnamese.woff2": "a9451023b76cb0661ca9d91e75c86c0b761c5b3a70544db64816c0a8dfa46f78"
