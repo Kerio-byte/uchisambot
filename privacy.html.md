@@ -1,6 +1,6 @@
 # Privacy Policy
 
-UchiSamBot (Study Helper) · Last updated: 15 December 2026
+UchiSamBot (Study Helper) · Last updated: 22 December 2026
 
 **Language:** this document is published in English (this section) and Russian (the section below). There are no other language versions; on the other language pages the link here is marked “(EN/RU)”.
 
@@ -16,6 +16,8 @@ UchiSamBot (Study Helper) is a Telegram bot that helps school students understan
 - The label of the link you arrived by — for example, that you came from our page on a launch platform. It is a word about a place, not about you, and we keep it to see which places bring readers.
 - The content you send to the bot: task texts, questions, and photos of tasks.
 - Technical records about processing: task status, timestamps, and processing details (which model handled the task, how many tokens it used).
+- Breakdown answers: the breakdown we sent you, the task it belongs to, your interface language, and timestamps — kept so we can check how clear and useful our answers are.
+- An events log: what kind of event it was (for example that the free limit was reached), its short details, and timestamps.
 - Purchase records: which breakdown pack you bought, its price in Telegram Stars, and Telegram's payment charge ID. We never receive your card or bank details — payments are processed by Telegram.
 - Referral data: which user invited which (user IDs only), so referral bonuses can be credited.
 - A few observations from the public part of your Telegram profile — the part other accounts can see when they open your profile: whether it has a photo; whether it has a @username; how long the bio is and which words from a short list it contains (school, student, parent, exam, tutor, English) — never the text of the bio itself; an age, if the bio states one; the kind of “last seen” your account shows (for example “recently”, “within a week”, “a long time ago”); whether a phone number is shown in the profile — we record only that it is shown, never the number; and how many group chats you share with the Telegram account we use to read public profiles. They are kept to understand who uses the bot: which ages, which subjects, students or parents. They are never published, never shown to other users, and never used for advertising.
@@ -77,7 +79,7 @@ Use the contact form on our website — we reply by email.
 
 ## Политика конфиденциальности
 
-UchiSamBot (Учебный помощник) · Обновлено: 15 декабря 2026
+UchiSamBot (Учебный помощник) · Обновлено: 22 декабря 2026
 
 UchiSamBot (Учебный помощник) — телеграм-бот, который помогает школьникам разбираться с домашними заданиями: разбирает задачи по шагам, объясняет темы простыми словами, проверяет решения и делает конспекты для повторения. Здесь описано, какие данные обрабатывает бот и как. Политика относится к боту (t.me/UchiSamBot) и его сайту (uchisambot.nalvorn.top). В этой политике «мы» — команда, которая ведёт UchiSamBot.
 
@@ -89,6 +91,8 @@ UchiSamBot (Учебный помощник) — телеграм-бот, кот
 - Метка ссылки, по которой вы пришли, — например, что вы перешли с нашей страницы на площадке запусков. Это слово о месте, а не о вас; оно нужно, чтобы видеть, откуда приходят читатели.
 - Содержание, которое вы отправляете боту: тексты задач, вопросы и фотографии заданий.
 - Технические записи об обработке: статус задачи, время, детали обработки (какая модель обрабатывала задачу, сколько токенов использовано).
+- Тексты разборов: текст разбора, который мы вам отправили, задача, к которой он относится, ваш выбранный язык интерфейса и время — храним, чтобы проверять понятность и качество ответов.
+- Журнал событий: вид события (например, что бесплатный лимит исчерпан), короткие подробности о нём и время.
 - Записи о покупках: какой пакет разборов куплен, его цена в звёздах Telegram и платёжный идентификатор Telegram. Данные карт и банковских счетов к нам не попадают — платежи обрабатывает Telegram.
 - Реферальные данные: кто кого пригласил (только user ID), чтобы начислять бонусы.
 - Несколько наблюдений из публичной части вашего профиля Telegram — той, которую видят другие аккаунты, открывая профиль: есть ли на нём фото; есть ли @username; какая длина описания и какие слова из короткого списка в нём встречаются (школа, студент, родитель, экзамен, репетитор, английский) — сам текст описания не сохраняется; возраст, если он указан в описании; какой вид отметки «был(а) в сети» показывает ваш аккаунт (например «недавно», «на этой неделе», «давно»); показан ли в профиле номер телефона — мы записываем только сам факт, никогда номер; и сколько общих групповых чатов у вас с тем аккаунтом Telegram, через который мы читаем публичные профили. Эти наблюдения нужны, чтобы понимать, кто пользуется ботом: какие возрасты, какие предметы, школьники или родители. Они не публикуются, не показываются другим пользователям и не используются для рекламы.
